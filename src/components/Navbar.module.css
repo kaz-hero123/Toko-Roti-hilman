@@ -1,0 +1,125 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 24px 0;
+  z-index: 100;
+  transition: all 0.3s ease;
+  background: transparent;
+}
+
+.scrolled {
+  background: rgba(253, 246, 238, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 16px 0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.navContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo a {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  letter-spacing: -0.5px;
+}
+
+/* Ensure logo remains visible on dark backgrounds before scrolling */
+:global(body:not(.scrolled)) .navbar:not(.scrolled) .logo a,
+:global(body:not(.scrolled)) .navbar:not(.scrolled) .navLinks a,
+:global(body:not(.scrolled)) .navbar:not(.scrolled) .dot {
+  color: var(--color-text-light);
+}
+
+.scrolled .logo a,
+.scrolled .navLinks a,
+.scrolled .dot {
+  color: var(--color-text-primary);
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.navLinks a {
+  font-size: 1rem;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.navLinks a:hover {
+  opacity: 0.7;
+}
+
+.dot {
+  color: var(--color-primary);
+  font-weight: bold;
+}
+
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--color-text-primary);
+  cursor: pointer;
+}
+
+:global(body:not(.scrolled)) .navbar:not(.scrolled) .hamburger {
+  color: var(--color-text-light);
+}
+
+.scrolled .hamburger {
+  color: var(--color-text-primary);
+}
+
+@media (max-width: 768px) {
+  .navLinks {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--color-bg-light);
+    flex-direction: column;
+    padding: 24px;
+    gap: 16px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+  }
+  
+  .navLinks.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .navLinks .dot {
+    display: none;
+  }
+
+  .navLinks a {
+    color: var(--color-text-primary) !important;
+  }
+
+  .hamburger {
+    display: block;
+    margin-left: 16px;
+  }
+  
+  .actions {
+    display: flex;
+    align-items: center;
+  }
+}
