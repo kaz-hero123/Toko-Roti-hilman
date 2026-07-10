@@ -1,0 +1,54 @@
+.trustBar {
+  background-color: #fff;
+  padding: 32px 0;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.iconWrapper {
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background-color: var(--color-bg-light);
+  border-radius: 50%;
+}
+
+.text {
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+@media (max-width: 768px) {
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+    justify-content: center;
+  }
+  .item {
+    justify-content: flex-start;
+    padding-left: 10%;
+  }
+}
