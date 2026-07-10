@@ -1,0 +1,111 @@
+.testimonials {
+  padding: 120px 0;
+  background-color: #fff;
+}
+
+.header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 60px;
+}
+
+.title {
+  font-size: clamp(2rem, 3vw, 2.75rem);
+  color: var(--color-text-primary);
+}
+
+.carouselContainer {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px;
+  background: var(--color-bg-light);
+  border-radius: var(--radius-card);
+  text-align: center;
+}
+
+.quoteIcon {
+  position: absolute;
+  top: -30px;
+  left: 40px;
+  color: rgba(193, 105, 79, 0.15); /* var(--color-primary) with low opacity */
+}
+
+.stars {
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.quoteText {
+  font-family: var(--font-heading);
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+  font-style: italic;
+  line-height: 1.5;
+  color: var(--color-text-primary);
+  margin-bottom: 40px;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.authorInfo {
+  text-align: left;
+}
+
+.authorName {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.authorRole {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 40px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: rgba(193, 105, 79, 0.3);
+  padding: 0;
+  transition: all 0.3s ease;
+}
+
+.activeDot {
+  background-color: var(--color-primary);
+  transform: scale(1.3);
+}
+
+@media (max-width: 600px) {
+  .carouselContainer {
+    padding: 30px 20px;
+  }
+  .quoteText {
+    min-height: 180px;
+  }
+}
