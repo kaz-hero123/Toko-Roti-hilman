@@ -7,24 +7,24 @@ export default function Testimonials() {
   const testimonials = [
     {
       id: 1,
-      name: 'Samira Khalil',
-      role: 'Regular, West Village',
-      text: 'The croissant shatters. It is the only way to describe it. Butter and air held together by sheer will.',
-      avatar: 'https://i.pravatar.cc/150?u=samira'
+      name: 'Sarah M.',
+      role: 'Local Customer',
+      text: 'Best croissants I have had since my trip to Paris! Perfectly flaky and buttery.',
+      avatar: 'https://ui-avatars.com/api/?name=Sarah+M&background=random'
     },
     {
       id: 2,
-      name: 'Elena Rossi',
-      role: 'Chef, Trattoria Bianca',
-      text: 'I have not found a better baguette in the city. The crust crackles when you hold it. The inside is a cloud.',
-      avatar: 'https://i.pravatar.cc/150?u=elena'
+      name: 'Elena R.',
+      role: 'Cafe Owner',
+      text: 'We serve Hilman\'s sourdough at our cafe and our customers absolutely love it.',
+      avatar: 'https://ui-avatars.com/api/?name=Elena+R&background=random'
     },
     {
       id: 3,
-      name: 'David Chen',
-      role: 'Neighbor, 3 years',
-      text: 'Their olive loaf is dangerous. I meant to save half for dinner. I ate the whole thing standing at the counter.',
-      avatar: 'https://i.pravatar.cc/150?u=david'
+      name: 'David C.',
+      role: 'Regular Customer',
+      text: 'The olive loaf is amazing. I come here every weekend to get fresh bread for my family.',
+      avatar: 'https://ui-avatars.com/api/?name=David+C&background=random'
     }
   ];
 
@@ -41,7 +41,7 @@ export default function Testimonials() {
     <section className={styles.testimonials}>
       <div className={`container`}>
         <div className={styles.header}>
-          <h2 className={styles.title}>The truth comes from the mouths that eat the bread</h2>
+          <h2 className={styles.title}>What Our Customers Say</h2>
         </div>
 
         <div className={styles.carouselContainer}>
