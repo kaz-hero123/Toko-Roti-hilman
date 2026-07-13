@@ -24,8 +24,8 @@ export default function Process() {
     <section className={styles.process}>
       <div className={`container`}>
         <div className={styles.header}>
-          <h2 className={styles.title}>From flour to crust, by hand</h2>
-          <p className={styles.subtitle}>Every loaf. Every morning. No exceptions.</p>
+          <h2 className={styles.title}>Freshly Baked Daily</h2>
+          <p className={styles.subtitle}>We follow a careful process to bring you the best artisan bread.</p>
         </div>
 
         <div className={styles.timeline}>

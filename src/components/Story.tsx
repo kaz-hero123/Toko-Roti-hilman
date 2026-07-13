@@ -27,7 +27,7 @@ export default function Story() {
           transition={{ duration: 0.8 }}
           className={styles.textCol}
         >
-          <h2 className={styles.title}>The old way is the only way we know</h2>
+          <h2 className={styles.title}>Our Baking Philosophy</h2>
           
           <div className={styles.content}>
             <motion.p
@@ -36,7 +36,7 @@ export default function Story() {
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: 0.2 }}
             >
-              We use stone-ground flour and a starter fed daily. The work starts at three in the morning. There is no shortcut to a good crust.
+              We believe in keeping things simple and authentic. Using premium stone-ground flour and our signature sourdough starter, we prepare fresh batches every morning.
             </motion.p>
             <motion.p
               initial={{ opacity: 0, y: 10 }}
@@ -44,7 +44,7 @@ export default function Story() {
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: 0.4 }}
             >
-              When you use just flour, water, and salt, you can't hide anything. Every variable matters. The humidity in the air, the temperature of the water, the mood of the baker. It's a daily conversation with the dough.
+              Great bread takes time. Our process focuses on quality ingredients and careful preparation to ensure every loaf has the perfect crust and flavor you will love.
             </motion.p>
           </div>
           
