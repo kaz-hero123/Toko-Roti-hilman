@@ -6,19 +6,19 @@ export default function Bestsellers() {
     {
       id: 1,
       name: 'The Sourdough',
-      desc: 'A dark, blistered crust and a tang that lingers.',
+      desc: 'Our signature sourdough with a crispy crust and perfectly chewy center.',
       image: 'https://images.unsplash.com/photo-1549931319-a545dcf3bc73?q=80&w=800&auto=format&fit=crop'
     },
     {
       id: 2,
       name: 'Classic Croissant',
-      desc: 'Butter and air held together by sheer will.',
+      desc: 'Flaky, buttery, and baked fresh every morning.',
       image: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=800&auto=format&fit=crop'
     },
     {
       id: 3,
       name: 'Olive & Herb Loaf',
-      desc: 'Dense, earthy, and impossible to put down.',
+      desc: 'A savory favorite loaded with premium olives and fresh herbs.',
       image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=800&auto=format&fit=crop'
     }
   ];
@@ -27,8 +27,8 @@ export default function Bestsellers() {
     <section id="bread" className={styles.bestsellers}>
       <div className={`container`}>
         <div className={styles.header}>
-          <h2 className={styles.title}>What the morning demands</h2>
-          <p className={styles.subtitle}>The few things we do, we do until they are perfect.</p>
+          <h2 className={styles.title}>Our Bestsellers</h2>
+          <p className={styles.subtitle}>Customer favorites baked fresh every day.</p>
         </div>
 
         <div className={styles.grid}>
