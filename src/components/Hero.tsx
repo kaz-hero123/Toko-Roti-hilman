@@ -23,7 +23,7 @@ export default function Hero() {
           transition={{ duration: 0.8, ease: "easeOut" }}
           className={styles.title}
         >
-          Baked before the sun<br/>breaks the horizon
+          Fresh Artisan Bread,<br/>Baked Daily
         </motion.h1>
         
         <motion.p 
@@ -32,7 +32,7 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
           className={styles.subtitle}
         >
-          There is a truth in flour, water, and salt. Taste the craft that comes from a wood-fired oven and hands that know the dough.
+          Made with natural sourdough starter, organic flour, and a lot of patience. Taste the difference of real, handmade bread from our local oven.
         </motion.p>
         
         <motion.div 

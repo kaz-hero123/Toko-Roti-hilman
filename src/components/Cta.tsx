@@ -16,10 +16,10 @@ export default function Cta() {
       <motion.div style={{ y }} className={styles.parallaxBg}></motion.div>
       <div className={styles.overlay}></div>
       <div className={`container ${styles.content}`}>
-        <h2 className={styles.title}>The bread is almost gone</h2>
+        <h2 className={styles.title}>Grab Yours Before We Sell Out</h2>
         <p className={styles.subtitle}>
-          We bake once. When it is gone, it is gone.<br/>
-          Do not wait for the afternoon sun.
+          We bake a limited batch every morning to ensure the best quality.<br/>
+          Order ahead or visit our bakery early!
         </p>
         <div className={styles.actions}>
           <button className="btn btn-primary">Order Now</button>
