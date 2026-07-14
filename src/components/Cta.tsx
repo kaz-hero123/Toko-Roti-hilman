@@ -2,30 +2,54 @@ import { motion, useScroll, useTransform } from 'framer-motion';
 import { useRef } from 'react';
 import styles from './Cta.module.css';
 
-export default function Cta() {
-  const ref = useRef(null);
+const Cta = () => {
+  const containerRef = useRef(null);
   const { scrollYProgress } = useScroll({
-    target: ref,
+    target: containerRef,
     offset: ["start end", "end start"]
   });
   
-  const y = useTransform(scrollYProgress, [0, 1], ["-20%", "20%"]);
+  const y = useTransform(scrollYProgress, [0, 1], ["-10%", "10%"]);
 
   return (
-    <section ref={ref} className={styles.cta}>
-      <motion.div style={{ y }} className={styles.parallaxBg}></motion.div>
-      <div className={styles.overlay}></div>
-      <div className={`container ${styles.content}`}>
-        <h2 className={styles.title}>Grab Yours Before We Sell Out</h2>
-        <p className={styles.subtitle}>
-          We bake a limited batch every morning to ensure the best quality.<br/>
-          Order ahead or visit our bakery early!
-        </p>
-        <div className={styles.actions}>
-          <button className="btn btn-primary">Order Now</button>
-          <a href="#visit" className={`btn btn-outline ${styles.visitBtn}`}>Visit Us</a>
-        </div>
+    <section className={styles.cta} ref={containerRef}>
+      <motion.div className={styles.parallaxBg} style={{ y }} />
+      <div className={styles.overlay} />
+      
+      <div className={styles.content}>
+        <motion.h2 
+          className={styles.title}
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+        >
+          Nikmati Roti Hangat Hari Ini
+        </motion.h2>
+        
+        <motion.p 
+          className={styles.subtitle}
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.2 }}
+        >
+          Kunjungi toko kami atau pesan online untuk mendapatkan roti segar setiap hari.
+        </motion.p>
+        
+        <motion.div 
+          className={styles.actions}
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.4 }}
+        >
+          <button className="btn btn-primary">Pesan Sekarang</button>
+          <button className={`btn btn-outline ${styles.visitBtn}`}>Lokasi Toko</button>
+        </motion.div>
       </div>
     </section>
   );
-}
+};
+
+export default Cta;
