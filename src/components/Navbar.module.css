@@ -31,7 +31,6 @@
   letter-spacing: -0.5px;
 }
 
-/* Ensure logo remains visible on dark backgrounds before scrolling */
 :global(body:not(.scrolled)) .navbar:not(.scrolled) .logo a,
 :global(body:not(.scrolled)) .navbar:not(.scrolled) .navLinks a,
 :global(body:not(.scrolled)) .navbar:not(.scrolled) .dot {

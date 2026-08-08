@@ -1,5 +1,4 @@
 :root {
-  /* Colors */
   --color-primary: #C1694F;
   --color-primary-hover: #A85A43;
   --color-accent: #3B2314;
@@ -8,16 +7,13 @@
   --color-text-primary: #1A1A1A;
   --color-text-light: #F5EDE4;
   
-  /* Typography */
   --font-heading: 'Playfair Display', serif;
   --font-body: 'DM Sans', sans-serif;
   
-  /* Radii */
   --radius-card: 8px;
   --radius-button: 24px;
 }
 
-/* Reset & Base Styles */
 html {
   scroll-behavior: smooth;
 }
@@ -76,7 +72,6 @@ img {
   display: block;
 }
 
-/* Utility Classes */
 .container {
   width: 100%;
   max-width: 1200px;

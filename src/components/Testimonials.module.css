@@ -28,7 +28,7 @@
   position: absolute;
   top: -30px;
   left: 40px;
-  color: rgba(193, 105, 79, 0.15); /* var(--color-primary) with low opacity */
+  color: rgba(193, 105, 79, 0.15);
 }
 
 .stars {
